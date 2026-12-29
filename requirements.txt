@@ -1,0 +1,14 @@
+mediapipe
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+pillow
+requests
+python-dotenv
+gTTS
+pyttsx3
+pygame-ce
+streamlit
+pytest

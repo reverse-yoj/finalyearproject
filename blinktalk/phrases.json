@@ -1,0 +1,66 @@
+{
+  "columns": 4,
+  "tiles": [
+    {"id": "call_nurse", "kind": "phrase", "urgent": true, "complete": true,
+     "text": {"en": "Call nurse", "ta": "நர்ஸை அழைக்கவும்", "hi": "नर्स को बुलाएँ"},
+     "sentence": {"en": "Please call the nurse.", "ta": "தயவுசெய்து நர்ஸை அழைக்கவும்.", "hi": "कृपया नर्स को बुलाइए।"}},
+    {"id": "pain", "kind": "phrase", "urgent": true,
+     "text": {"en": "I'm in pain", "ta": "வலிக்கிறது", "hi": "दर्द है"},
+     "sentence": {"en": "I am in pain.", "ta": "எனக்கு வலிக்கிறது.", "hi": "मुझे दर्द हो रहा है।"}},
+    {"id": "breath", "kind": "phrase", "urgent": true, "complete": true,
+     "text": {"en": "Can't breathe", "ta": "மூச்சுத் திணறல்", "hi": "साँस नहीं आ रही"},
+     "sentence": {"en": "I am having trouble breathing.", "ta": "எனக்கு மூச்சு விட முடியவில்லை.", "hi": "मुझे साँस लेने में तकलीफ़ हो रही है।"}},
+    {"id": "toilet", "kind": "phrase",
+     "text": {"en": "Need toilet", "ta": "கழிப்பறை", "hi": "शौचालय"},
+     "sentence": {"en": "I need to use the toilet, please.", "ta": "நான் கழிப்பறைக்குச் செல்ல வேண்டும்.", "hi": "मुझे शौचालय जाना है।"}},
+
+    {"id": "water", "kind": "phrase",
+     "text": {"en": "Water", "ta": "தண்ணீர்", "hi": "पानी"},
+     "sentence": {"en": "I would like some water, please.", "ta": "எனக்குத் தண்ணீர் வேண்டும்.", "hi": "मुझे पानी चाहिए।"}},
+    {"id": "food", "kind": "phrase",
+     "text": {"en": "Food", "ta": "உணவு", "hi": "खाना"},
+     "sentence": {"en": "I would like some food, please.", "ta": "எனக்கு உணவு வேண்டும்.", "hi": "मुझे खाना चाहिए।"}},
+    {"id": "medicine", "kind": "phrase",
+     "text": {"en": "Medicine", "ta": "மருந்து", "hi": "दवा"},
+     "sentence": {"en": "I need my medicine, please.", "ta": "எனக்கு மருந்து வேண்டும்.", "hi": "मुझे दवा चाहिए।"}},
+    {"id": "temperature", "kind": "phrase",
+     "text": {"en": "Too hot / cold", "ta": "சூடு / குளிர்", "hi": "गर्मी / ठंड"},
+     "sentence": {"en": "The room temperature is uncomfortable for me.", "ta": "அறையின் வெப்பநிலை எனக்கு அசௌகரியமாக உள்ளது.", "hi": "कमरे का तापमान मुझे ठीक नहीं लग रहा।"}},
+
+    {"id": "position", "kind": "phrase",
+     "text": {"en": "Change position", "ta": "நிலையை மாற்றவும்", "hi": "करवट बदलें"},
+     "sentence": {"en": "Please help me change my position.", "ta": "தயவுசெய்து என் படுக்கை நிலையை மாற்றவும்.", "hi": "कृपया मेरी करवट बदल दीजिए।"}},
+    {"id": "head", "kind": "phrase",
+     "text": {"en": "Head", "ta": "தலை", "hi": "सिर"},
+     "sentence": {"en": "My head is bothering me.", "ta": "என் தலையில் அசௌகரியமாக உள்ளது.", "hi": "मुझे सिर में तकलीफ़ है।"}},
+    {"id": "chest", "kind": "phrase",
+     "text": {"en": "Chest", "ta": "மார்பு", "hi": "छाती"},
+     "sentence": {"en": "My chest is bothering me.", "ta": "என் மார்பில் அசௌகரியமாக உள்ளது.", "hi": "मुझे छाती में तकलीफ़ है।"}},
+    {"id": "stomach", "kind": "phrase",
+     "text": {"en": "Stomach", "ta": "வயிறு", "hi": "पेट"},
+     "sentence": {"en": "My stomach is bothering me.", "ta": "என் வயிற்றில் அசௌகரியமாக உள்ளது.", "hi": "मुझे पेट में तकलीफ़ है।"}},
+
+    {"id": "yes", "kind": "instant",
+     "text": {"en": "Yes", "ta": "ஆம்", "hi": "हाँ"},
+     "sentence": {"en": "Yes.", "ta": "ஆம்.", "hi": "हाँ।"}},
+    {"id": "no", "kind": "instant",
+     "text": {"en": "No", "ta": "இல்லை", "hi": "नहीं"},
+     "sentence": {"en": "No.", "ta": "இல்லை.", "hi": "नहीं।"}},
+    {"id": "speak", "kind": "speak",
+     "text": {"en": "Speak", "ta": "பேசு", "hi": "बोलें"}},
+    {"id": "back", "kind": "back",
+     "text": {"en": "Back", "ta": "பின் செல்", "hi": "वापस"}}
+  ],
+  "combos": {
+    "head+pain": {"en": "I have pain in my head.", "ta": "எனக்குத் தலை வலிக்கிறது.", "hi": "मेरे सिर में दर्द है।"},
+    "chest+pain": {"en": "I have pain in my chest.", "ta": "எனக்கு மார்பு வலிக்கிறது.", "hi": "मेरी छाती में दर्द है।"},
+    "pain+stomach": {"en": "I have pain in my stomach.", "ta": "எனக்கு வயிறு வலிக்கிறது.", "hi": "मेरे पेट में दर्द है।"}
+  },
+  "prompts": {
+    "confirm": {"en": "Close your eyes again to confirm.", "ta": "உறுதிப்படுத்த மீண்டும் கண்களை மூடவும்.", "hi": "पक्का करने के लिए फिर से आँखें बंद करें।"},
+    "alerting": {"en": "Calling the nurse.", "ta": "நர்ஸை அழைக்கிறோம்.", "hi": "नर्स को बुलाया जा रहा है।"},
+    "acknowledged": {"en": "The nurse has seen your request.", "ta": "நர்ஸ் உங்கள் கோரிக்கையைப் பார்த்துவிட்டார்.", "hi": "नर्स ने आपका अनुरोध देख लिया है।"},
+    "eyes_open": {"en": "Keep your eyes open and look at the screen.", "ta": "கண்களைத் திறந்து திரையைப் பார்க்கவும்.", "hi": "आँखें खुली रखें और स्क्रीन की ओर देखें।"},
+    "eyes_closed": {"en": "Now close your eyes until you hear the beep.", "ta": "இப்போது பீப் ஒலி கேட்கும் வரை கண்களை மூடவும்.", "hi": "अब बीप सुनाई देने तक आँखें बंद रखें।"}
+  }
+}

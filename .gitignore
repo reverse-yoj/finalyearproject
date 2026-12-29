@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets: never commit these
+.env
+firmware/**/secrets.h
+
+# Private data: patient logs, calibration, volunteer measurements, voice cache
+data/*
+!data/public/
+data/public/videos/
+
+# Trained model includes volunteer-derived data; retrain with tools/train_model.py
+models/blink_model.joblib
