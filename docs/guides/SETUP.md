@@ -24,13 +24,12 @@ On the free tier Google may use what you send to improve its products. Use it wi
 
 ## 4. Telegram alerts (free)
 1. In Telegram, open **@BotFather**, send `/newbot`, and follow the steps. Copy the token.
-2. Paste it in `.env` after `TELEGRAM_BOT_TOKEN=`.
-3. Make a group for the nurses and add your bot. Send `/start@YourBotName` in the group.
-4. In the project folder, click the address bar, type `cmd`, press Enter, and run:
-   ```
-   "%USERPROFILE%\blinktalk-venv\Scripts\python.exe" -m tools.telegram_setup
-   ```
-5. Copy the `TELEGRAM_CHAT_ID=...` line into `.env`. Run the command again to get a test message.
+2. In File Explorer, double-click `7_telegram_setup.bat` and paste the token (right-click pastes).
+3. In Telegram, open your new bot and press **START**. For a nurse group, add the bot to the group and send `/start@YourBotName` there instead.
+4. Go back to the black window and press Enter. You should get a test message.
+5. Restart BlinkTalk.
+
+To change who gets the alerts, run it again.
 
 ## 5. Try a full alert without hardware
 1. Start `3_fake_esp32.bat`. Its web page opens by itself. Keep the black window open.

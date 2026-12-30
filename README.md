@@ -16,6 +16,7 @@ An AI-assisted eye-blink and head-gesture communication system for speech- and m
 | `4_dashboard.bat` | Nurse dashboard |
 | `5_record_volunteer.bat` | Record a volunteer's blinks |
 | `6_train_model.bat` | Train and compare the blink models |
+| `7_telegram_setup.bat` | Connect Telegram nurse alerts |
 
 **What is left for the team: [docs/WHAT_YOU_MUST_DO.md](docs/WHAT_YOU_MUST_DO.md)**
 
