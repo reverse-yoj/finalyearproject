@@ -3,8 +3,11 @@ Run:  python -m blinktalk.fake_esp32      then open http://127.0.0.1:8032
 It answers the same addresses as firmware/blinktalk_esp32."""
 import json
 import threading
+import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
+
+import requests
 
 PORT = 8032
 
@@ -77,9 +80,23 @@ def make_server(port: int = PORT) -> ThreadingHTTPServer:
     return server
 
 
-if __name__ == "__main__":
-    print(f"Fake ESP32 running. Open http://127.0.0.1:{PORT}  (Ctrl+C to stop)", flush=True)
+def main():
+    address = f"http://127.0.0.1:{PORT}"
     try:
-        make_server().serve_forever()
+        requests.get(address + "/status", timeout=1)
+        print(f"The fake ESP32 is already running at {address}")
+        webbrowser.open(address)
+        return
+    except requests.RequestException:
+        pass
+    server = make_server()
+    print(f"Fake ESP32 running at {address}\nKeep this window open. Ctrl+C stops it.", flush=True)
+    webbrowser.open(address)
+    try:
+        server.serve_forever()
     except KeyboardInterrupt:
         pass
+
+
+if __name__ == "__main__":
+    main()

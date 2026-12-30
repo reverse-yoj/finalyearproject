@@ -1,5 +1,6 @@
 @echo off
 cd /d "%~dp0"
-echo Starting, please wait. This can take 10 to 30 seconds...
+if not exist .env copy .env.example .env >nul
+echo Starting. The page opens by itself. KEEP THIS WINDOW OPEN while testing.
 "%USERPROFILE%\blinktalk-venv\Scripts\python.exe" -m blinktalk.fake_esp32
 pause

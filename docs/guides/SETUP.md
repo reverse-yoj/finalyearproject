@@ -33,7 +33,7 @@ On the free tier Google may use what you send to improve its products. Use it wi
 5. Copy the `TELEGRAM_CHAT_ID=...` line into `.env`. Run the command again to get a test message.
 
 ## 5. Try a full alert without hardware
-1. Start `3_fake_esp32.bat` and open <http://127.0.0.1:8032>.
+1. Start `3_fake_esp32.bat`. Its web page opens by itself. Keep the black window open.
 2. Start `2_blinktalk.bat`, choose **Call nurse**, and blink again to confirm.
 3. The red light on the page turns on. Press the nurse button there; BlinkTalk shows "Nurse acknowledged".
 
@@ -43,6 +43,8 @@ On the free tier Google may use what you send to improve its products. Use it wi
 | "Webcam not found" | Close Zoom, Teams and Camera. For a USB webcam set `CAMERA_INDEX=1` in `.env` |
 | Blinks are missed | More light on the face, camera at eye level, then **Calibrate again** |
 | Natural blinks select | **Calibrate again**; check for glare on glasses |
+| Fake ESP32 page says "connection refused" | Its black window was closed. Start `3_fake_esp32.bat` again |
+| ESP32 shows "not set up" | Check `ESP32_URL` in `.env`, then restart BlinkTalk |
 | No Tamil or Hindi sound | Connect to the internet and run `setup.bat` again |
 | Changed a phrase | Edit `blinktalk/phrases.json`, then run `setup.bat` again to get its audio |
 
