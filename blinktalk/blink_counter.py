@@ -21,6 +21,7 @@ def main():
     try:
         while tracker.error is None:
             for s in tracker.drain():
+                last = s
                 if detector is None:
                     if s.face_found:
                         started = started or s.t
@@ -38,7 +39,6 @@ def main():
                 if detector.last_event is not seen:
                     seen = detector.last_event
                     counts["deliberate" if gesture is Gesture.SELECT else "natural"] += 1
-                last = s
             if tracker.preview is None:
                 time.sleep(0.02)
                 continue
