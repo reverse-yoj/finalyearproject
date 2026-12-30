@@ -6,7 +6,7 @@ An AI-assisted eye-blink and head-gesture communication system for speech- and m
 
 ## Start here
 1. Double-click `setup.bat` once, with internet. Full steps: [Setup guide](docs/guides/SETUP.md)
-2. Double-click one of these:
+2. Open this folder in **File Explorer** (not VS Code, which only shows the text) and double-click one of these:
 
 | File | What it does |
 |---|---|
