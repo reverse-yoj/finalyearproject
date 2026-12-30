@@ -4,7 +4,7 @@ The software, ESP32 code and guides are written. These jobs need people. Tick th
 
 ## Now, before 11 January 2027
 - [ ] Every member: follow the [setup guide](guides/SETUP.md) on their laptop
-- [ ] Run `1_blink_counter.bat` and check that it counts your blinks (first milestone)
+- [x] Run `1_blink_counter.bat` and check that it counts your blinks (first milestone, done 30 Dec 2026)
 - [ ] Every member: read their [viva notes](viva/) and find each step in the code
 - [ ] **A fluent Tamil speaker and a fluent Hindi speaker: check every line in `blinktalk/phrases.json`.** The translations are drafts. Run `setup.bat` again after changes
 - [ ] Order the ESP32 parts ([shopping list](guides/ESP32_BUILD.md#1-shopping-list))
