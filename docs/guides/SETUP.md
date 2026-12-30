@@ -14,11 +14,12 @@ Do this once on each laptop. You need Windows 10/11, a webcam and internet.
 
 ## 3. Gemini key (optional, free tier)
 Without it, BlinkTalk uses ready-made sentences.
-1. Go to [aistudio.google.com](https://aistudio.google.com), sign in, choose **Get API key** and create a key.
-2. Open the file `.env` with Notepad and paste it after `GEMINI_API_KEY=`.
-3. Restart BlinkTalk. After you pick two tiles and Speak, the dashboard's "source" column shows `gemini`.
+1. Go to [aistudio.google.com/apikey](https://aistudio.google.com/apikey), sign in with a Google account and choose **Create API key**. Copy the key. Do not turn on billing.
+2. In File Explorer, double-click `8_gemini_setup.bat` and paste the key (right-click pastes).
+3. It tries one sentence in each language. Tamil and Hindi letters may look broken in the black window; they are fine in BlinkTalk.
+4. Restart BlinkTalk. AI is used when a sentence has two or more picks; the dashboard's "source" column then shows `gemini`.
 
-On the free tier Google may use what you send to improve its products. Use it with volunteers, not real patients. If the model name stops working, choose a current one from Google's site and change `GEMINI_MODEL`.
+On the free tier Google may use what you send to improve its products. Use it with volunteers, not real patients. If the model stops working, run `8_gemini_setup.bat` again; it finds a current one.
 
 **Local AI instead:** install [Ollama](https://ollama.com), run `ollama pull gemma3:1b` (about 0.8 GB), and set `AI_PROVIDER=ollama`. On an 8 GB laptop close other apps first. Its Tamil and Hindi have not been checked.
 

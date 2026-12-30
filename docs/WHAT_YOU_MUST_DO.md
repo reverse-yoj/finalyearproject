@@ -11,7 +11,8 @@ The software, ESP32 code and guides are written. These jobs need people. Tick th
 - [ ] Run the ESP32 in Wokwi and save a screenshot
 
 ## Before the 1st Review, 28 January 2027
-- [ ] Create the Telegram bot and, if you want AI sentences, the Gemini key
+- [x] Create the Telegram bot (working 30 Dec 2026)
+- [ ] Create the Gemini key for AI sentences (`8_gemini_setup.bat`)
 - [ ] Record your 4 members ([recording guide](guides/VOLUNTEER_RECORDING.md)) and run `6_train_model.bat`
 - [ ] Put the [diagrams](DIAGRAMS.md) in your slides, plus the budget with real prices
 - [ ] Add [blinktalk.app](https://blinktalk.app/) to the literature survey: an existing free tool with the same name. Be ready to explain how yours differs
