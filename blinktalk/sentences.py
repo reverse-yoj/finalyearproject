@@ -19,14 +19,16 @@ class Sentence:
     offline: list[str]       # ready-made version, always speakable
 
 
-def build_prompt(picks: list[Tile], lang: str) -> str:
-    chosen = "; ".join(t.text["en"] for t in picks)
+def build_prompt(lines: list[str], lang: str) -> str:
+    """lines: the ready-made sentences for the picks, already in the right language.
+    Whole sentences keep the meaning clearer than tile names such as "Chest"."""
+    said = "\n".join(f"- {line}" for line in lines)
     return (
-        "A patient who cannot speak chose these phrases, in this order: "
-        f"{chosen}.\n"
-        f"Write ONE short, polite, first-person sentence in simple spoken {LANGUAGES[lang]} "
-        "that says exactly this to a nurse. Include every phrase. Do not add any symptom, "
-        "cause, amount, time or advice that was not chosen. "
+        f"A patient who cannot speak wants to tell a nurse these things in {LANGUAGES[lang]}:\n"
+        f"{said}\n"
+        f"Join them into ONE short, polite, natural sentence in simple everyday spoken {LANGUAGES[lang]}, "
+        "in the first person and in the same order. Keep every item and its exact meaning. "
+        "Do not add any symptom, cause, link, amount, time or advice. "
         f"Reply with only the sentence, in {LANGUAGES[lang]} script.")
 
 
@@ -75,7 +77,7 @@ def make_sentence(book: PhraseBook, picks: list[Tile], lang: str) -> Sentence:
     # A single pick already has a good sentence, so it never waits for AI.
     if ask and len(picks) > 1:
         try:
-            return Sentence(check(ask(build_prompt(picks, lang)), lang), provider, offline)
+            return Sentence(check(ask(build_prompt(offline, lang)), lang), provider, offline)
         except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as error:
             print(f"AI sentence not available ({type(error).__name__}); using the offline one.")
     return Sentence(" ".join(offline), "template", offline)

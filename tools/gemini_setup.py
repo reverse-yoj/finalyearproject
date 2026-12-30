@@ -60,7 +60,7 @@ def try_sentences() -> int:
     for lang, name in LANGUAGES.items():
         started = time.monotonic()
         try:
-            text = check(ask_gemini(build_prompt(picks, lang)), lang)
+            text = check(ask_gemini(build_prompt(book.offline_sentences(picks, lang), lang)), lang)
             worked += 1
             print(f"  {name}: {text}   ({time.monotonic() - started:.1f} s)")
         except requests.Timeout:

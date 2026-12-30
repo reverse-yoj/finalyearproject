@@ -12,7 +12,7 @@ The software, ESP32 code and guides are written. These jobs need people. Tick th
 
 ## Before the 1st Review, 28 January 2027
 - [x] Create the Telegram bot (working 30 Dec 2026)
-- [ ] Create the Gemini key for AI sentences (`8_gemini_setup.bat`)
+- [x] Create the Gemini key for AI sentences (working 30 Dec 2026)
 - [ ] Record your 4 members ([recording guide](guides/VOLUNTEER_RECORDING.md)) and run `6_train_model.bat`
 - [ ] Put the [diagrams](DIAGRAMS.md) in your slides, plus the budget with real prices
 - [ ] Add [blinktalk.app](https://blinktalk.app/) to the literature survey: an existing free tool with the same name. Be ready to explain how yours differs

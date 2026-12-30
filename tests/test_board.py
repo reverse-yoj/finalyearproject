@@ -166,8 +166,9 @@ def test_wrong_language_falls_back(monkeypatch):
 
 
 def test_prompt_has_only_phrases():
-    p = sentences.build_prompt(PICKS, "ta")
-    assert "Water; Medicine" in p and "Tamil" in p
+    lines = BOOK.offline_sentences(PICKS, "ta")
+    p = sentences.build_prompt(lines, "ta")
+    assert all(line in p for line in lines) and "Tamil" in p
 
 
 def test_offline_lines_all_have_saved_audio():
